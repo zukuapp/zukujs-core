@@ -1,7 +1,7 @@
 <!-- BEGIN ZUKU OFFICIAL BRAND -->
 <!-- markdownlint-disable MD033 MD041 -->
 <p align="center">
-  <a href="https://docs.zuzunza.com/">
+  <a href="https://zuku.kr/">
     <picture>
       <source media="(prefers-color-scheme: dark)"
         srcset="docs/branding/zuku-logo-dark.png">
@@ -14,9 +14,21 @@
 <!-- markdownlint-enable MD033 MD041 -->
 <!-- END ZUKU OFFICIAL BRAND -->
 
-# @zuku/core
+<!-- markdownlint-disable MD013 MD033 -->
+<p align="center">
+  <a href="https://zuku.kr/w/updates"><img alt="ZUKU engine: Shizuku III" src="https://img.shields.io/badge/ZUKU-Shizuku%20III-00BCF2"></a>
+  <img alt="CoreEngine XP" src="https://img.shields.io/badge/CoreEngine-XP-EC008C">
+  <a href="CHANGELOG.md"><img alt="Version v27.26102701" src="https://img.shields.io/badge/version-v27.26102701-FFD600"></a>
+</p>
+<p align="center">
+  <a href="https://zuku.kr/">ZUKU</a> ·
+  <a href="https://docs.zuzunza.com/en/">Developer docs</a> ·
+  <a href="https://zuku.kr/w/updates">Updates</a> ·
+  <a href="https://github.com/zukuapp/.github/blob/main/docs/repository-map.en.md">Repositories</a>
+</p>
+<!-- markdownlint-enable MD013 MD033 -->
 
-![version](https://img.shields.io/badge/version-v27.26102701-informational)
+# @zuku/core
 
 `@zuku/core` is a standalone ESM library for the ZukuJS command grammar and bounded diagnostic redaction. It has zero runtime dependencies. The command parser accepts registered commands and string arguments and never evaluates JavaScript.
 
